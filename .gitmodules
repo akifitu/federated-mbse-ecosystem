@@ -1,0 +1,9 @@
+[submodule "hubs/mbse-model-registry"]
+	path = hubs/mbse-model-registry
+	url = https://github.com/akifitu/mbse-model-registry.git
+[submodule "hubs/release-readiness-command-center"]
+	path = hubs/release-readiness-command-center
+	url = https://github.com/akifitu/release-readiness-command-center.git
+[submodule "hubs/autonomous-disaster-response-program-office"]
+	path = hubs/autonomous-disaster-response-program-office
+	url = https://github.com/akifitu/autonomous-disaster-response-program-office.git

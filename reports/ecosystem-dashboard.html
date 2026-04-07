@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Federated MBSE Ecosystem</title>
+  <style>
+    :root {
+      --bg: #edf2f1;
+      --panel: rgba(255,255,255,0.9);
+      --ink: #1b2928;
+      --muted: #607270;
+      --accent: #0f766e;
+      --line: rgba(27,41,40,0.12);
+      --shadow: 0 18px 40px rgba(27, 41, 40, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #f2f8f7, #e1ecea);
+    }
+    main {
+      width: min(1160px, calc(100% - 28px));
+      margin: 0 auto;
+      padding: 28px 0 54px;
+    }
+    .hero, section, .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: 24px;
+    }
+    .hero {
+      padding: 28px;
+      background: linear-gradient(135deg, rgba(15,118,110,0.95), rgba(30,64,175,0.95));
+      color: #f6fffe;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+      font-family: "Georgia", serif;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin: 18px 0;
+    }
+    .card {
+      padding: 20px;
+      min-height: 116px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card span {
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 0.84rem;
+      letter-spacing: 0.07em;
+    }
+    .card strong {
+      color: var(--accent);
+      font-size: 1.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    section {
+      padding: 22px;
+      overflow: hidden;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>Federated MBSE Ecosystem</h1>
+      <p>Top-level systems engineering ecosystem linking program governance, MBSE model registry, and release-readiness hubs into one layered portfolio.</p>
+    </section>
+    <div class="metrics"><article class="card"><span>Direct Hubs</span><strong>3</strong></article>
+<article class="card"><span>Descendants</span><strong>9</strong></article>
+<article class="card"><span>Repository Nodes</span><strong>12</strong></article>
+<article class="card"><span>Validation Errors</span><strong>0</strong></article></div>
+    <div class="grid">
+      <section>
+        <h2>Direct Hubs</h2>
+        <table><thead><tr><th>title</th><th>repo name</th><th>hub type</th><th>status</th><th>discovered descendant nodes</th></tr></thead><tbody><tr><td>Autonomous Disaster Response Program Office</td><td>autonomous-disaster-response-program-office</td><td>program_hub</td><td>built</td><td>9</td></tr><tr><td>MBSE Model Registry</td><td>mbse-model-registry</td><td>model_hub</td><td>built</td><td>0</td></tr><tr><td>Release Readiness Command Center</td><td>release-readiness-command-center</td><td>release_hub</td><td>built</td><td>0</td></tr></tbody></table>
+      </section>
+      <section>
+        <h2>Topology Inventory</h2>
+        <table><thead><tr><th>title</th><th>local path</th><th>hub type</th><th>descendant nodes</th><th>capability summary</th></tr></thead><tbody><tr><td>Autonomous Disaster Response Program Office</td><td>hubs/autonomous-disaster-response-program-office</td><td>program_hub</td><td>9</td><td>Program-office hub that organizes engineering, governance, and operations descendants.</td></tr><tr><td>MBSE Model Registry</td><td>hubs/mbse-model-registry</td><td>model_hub</td><td>0</td><td>Architecture-view and model-package registry hub.</td></tr><tr><td>Release Readiness Command Center</td><td>hubs/release-readiness-command-center</td><td>release_hub</td><td>0</td><td>Release governance hub for publication readiness and blocker tracking.</td></tr></tbody></table>
+      </section>
+      <section>
+        <h2>Warnings</h2>
+        <ul><li>None</li></ul>
+      </section>
+      <section>
+        <h2>Errors</h2>
+        <ul><li>None</li></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

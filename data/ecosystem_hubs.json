@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ECO-001",
+    "title": "Autonomous Disaster Response Program Office",
+    "repo_name": "autonomous-disaster-response-program-office",
+    "local_path": "hubs/autonomous-disaster-response-program-office",
+    "github_url": "https://github.com/akifitu/autonomous-disaster-response-program-office",
+    "hub_type": "program_hub",
+    "status": "built",
+    "expected_descendant_nodes": 9,
+    "capability_summary": "Program-office hub that organizes engineering, governance, and operations descendants."
+  },
+  {
+    "id": "ECO-002",
+    "title": "MBSE Model Registry",
+    "repo_name": "mbse-model-registry",
+    "local_path": "hubs/mbse-model-registry",
+    "github_url": "https://github.com/akifitu/mbse-model-registry",
+    "hub_type": "model_hub",
+    "status": "built",
+    "expected_descendant_nodes": 0,
+    "capability_summary": "Architecture-view and model-package registry hub."
+  },
+  {
+    "id": "ECO-003",
+    "title": "Release Readiness Command Center",
+    "repo_name": "release-readiness-command-center",
+    "local_path": "hubs/release-readiness-command-center",
+    "github_url": "https://github.com/akifitu/release-readiness-command-center",
+    "hub_type": "release_hub",
+    "status": "built",
+    "expected_descendant_nodes": 0,
+    "capability_summary": "Release governance hub for publication readiness and blocker tracking."
+  }
+]

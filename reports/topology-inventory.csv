@@ -1,0 +1,4 @@
+title,local_path,hub_type,descendant_nodes,capability_summary
+Autonomous Disaster Response Program Office,hubs/autonomous-disaster-response-program-office,program_hub,9,"Program-office hub that organizes engineering, governance, and operations descendants."
+MBSE Model Registry,hubs/mbse-model-registry,model_hub,0,Architecture-view and model-package registry hub.
+Release Readiness Command Center,hubs/release-readiness-command-center,release_hub,0,Release governance hub for publication readiness and blocker tracking.
